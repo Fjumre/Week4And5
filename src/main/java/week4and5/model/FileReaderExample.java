@@ -23,7 +23,7 @@ public class FileReaderExample {
         for (String url : urlPDF) {
             System.out.println(url);
         }
-        
+
 
         ctx.result(String.join("\n", urlPDF));
 
