@@ -7,7 +7,6 @@ public class Main {
 
         FileReaderExample fileReaderExample = new FileReaderExample();
 
-        System.out.println(fileReaderExample);
 
     }
 }
