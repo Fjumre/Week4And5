@@ -100,10 +100,12 @@ public class FileReaderExample {
         return "report_" + (index + 1) + ".pdf";
     }
 
+    // Tjekker om feltet eksistere og ikke bare er tom
     private static boolean isNonEmpty(String s) {
         return s != null && !s.isBlank();
     }
 
+    // Tjekker om man vil få en fejl ved henting af info, altså om der er noget der kan hentes, ikke Null
     private static String safeGet(String[] arr, int i) {
         return (arr != null && i < arr.length) ? arr[i] : null;
     }
