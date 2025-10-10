@@ -79,7 +79,7 @@ public class FileReaderExample {
 
     private static boolean download(String urlStr, Path target) {
         if (!isNonEmpty(urlStr)) return false;
-        if (Files.exists(target)) return true; // skip hvis den allerede er hentet
+        if (Files.exists(target)) return true; // skipper hvis den allerede er hentet
         try (InputStream in = new URL(urlStr.trim()).openStream()) {
             Files.copy(in, target, StandardCopyOption.REPLACE_EXISTING);
             return true;
@@ -105,7 +105,7 @@ public class FileReaderExample {
         return s != null && !s.isBlank();
     }
 
-    // Tjekker om man vil få en fejl ved henting af info, altså om der er noget der kan hentes, ikke Null
+    // Tjekker om man vil få en fejl ved hentning af info, altså om der er noget der kan hentes, ikke Null
     private static String safeGet(String[] arr, int i) {
         return (arr != null && i < arr.length) ? arr[i] : null;
     }
