@@ -1,12 +1,14 @@
 package week4and5;
 
+import io.javalin.Javalin;
 import week4and5.model.FileReaderExample;
 
 public class Main {
-    static void main() {
+    public static void main(String[] args) {
+        Javalin app = Javalin.create().start(7070);
 
-        FileReaderExample fileReaderExample = new FileReaderExample();
+        app.get("/download", ctx -> FileReaderExample.readFile(ctx));
 
-
+        System.out.println("Server kører på http://localhost:7070/download");
     }
 }
