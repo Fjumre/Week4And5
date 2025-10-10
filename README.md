@@ -18,7 +18,7 @@ It automatically handles fallback links, skips already downloaded files, and run
 1. The program reads URLs from the `.csv` file (columns 37 and 38).
 2. It tries the primary link first; if that fails, it uses the fallback.
 3. Each file is saved in the `output/pdf/` folder.
-4. If a file with the same name already exists, it is **skipped**.
+4. If a file with the same name already exists, it is skipped.
 5. Results are collected and shown via `ctx.result(...)`.
 
 ---
@@ -34,4 +34,3 @@ It automatically handles fallback links, skips already downloaded files, and run
 
 - Java 17 or higher  
 - Javalin library (for handling the `Context` object)
-- Internet connection (for downloads)
